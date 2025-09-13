@@ -3,79 +3,136 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Séries de Ficção Científica - SeriesFlix</title>
+    <title>Gêneros - SeriesFlix</title>
     <link rel="stylesheet" href="../stlyes/style.css">
 </head>
 <body>
     <header>
-        <div class="container header-content">
-            <div class="logo">SeriesFlix</div>
+        <div class="container">
+            <h1>SeriesFlix</h1>
             <nav>
                 <ul>
-                    <li><a href="index.html">Início</a></li>
-                    <li><a href="drama.html">Drama</a></li>
-                    <li><a href="comedia.html">Comédia</a></li>
-                    <li><a href="scifi.html">Ficção Científica</a></li>
-                    <li><a href="top10.html">Top 10</a></li>
+                    <li><a href="trabalho3trimestre.html">Home</a></li>
+                    <li><a href="trabalho3trimestrepag2.html">Séries Populares</a></li>
+                    <li><a href="trabalho3trimestrepag3.html">Lançamentos</a></li>
+                    <li><a href="trabalho3trimestrepag4.html" class="active">Gêneros</a></li>
+                    <li><a href="trabalho3trimestrepag5.html">Sobre</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
-    <main class="container">
-        <h1 class="page-title">Séries de Ficção Científica</h1>
-        <p>Viaje para outros mundos e realidades com essas séries incríveis de ficção científica.</p>
-        
-        <div class="series-grid">
-            <div class="serie-card">
-                <div class="serie-img">Black Mirror</div>
-                <div class="serie-info">
-                    <h3>Black Mirror</h3>
-                    <p>Episódios independentes exploram um futuro high-tech onde a humanidade confronta suas inovações.</p>
-                </div>
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h2>Gêneros</h2>
+                <p>Explore séries por categoria</p>
             </div>
-            
-            <div class="serie-card">
-                <div class="serie-img">The Expanse</div>
-                <div class="serie-info">
-                    <h3>The Expanse</h3>
-                    <p>No futuro, a humanidade colonizou o sistema solar e está à beira de uma guerra interplanetária.</p>
-                </div>
-            </div>
-            
-            <div class="serie-card">
-                <div class="serie-img">Westworld</div>
-                <div class="serie-info">
-                    <h3>Westworld</h3>
-                    <p>Um parque temático futurista permite que os visitantes vivam suas fantasias com andróides.</p>
-                </div>
-            </div>
-            
-            <div class="serie-card">
-                <div class="serie-img">The Mandalorian</div>
-                <div class="serie-info">
-                    <h3>The Mandalorian</h3>
-                    <p>Um pistoleiro solitário trabalha nas bordas mais distantes da galáxia, longe da autoridade da Nova República.</p>
-                </div>
-            </div>
-        </div>
+        </section>
 
-        <!-- Botões de navegação entre páginas -->
-        <div class="page-nav">
-            <a href="index.html" class="nav-button">Página Inicial</a>
-            <a href="drama.html" class="nav-button">Séries de Drama</a>
-            <a href="comedia.html" class="nav-button">Séries de Comédia</a>
-            <a href="top10.html" class="nav-button">Top 10 Séries</a>
-        </div>
+        <section class="genres">
+            <div class="container">
+                <div class="genres-grid">
+                    <div class="genre-card drama">
+                        <h3>Drama</h3>
+                        <p>Séries emocionantes e intensas</p>
+                        <a href="#">Ver séries</a>
+                    </div>
+                    <div class="genre-card comedy">
+                        <h3>Comédia</h3>
+                        <p>Risadas garantidas</p>
+                        <a href="#">Ver séries</a>
+                    </div>
+                    <div class="genre-card action">
+                        <h3>Ação</h3>
+                        <p>Adrenalina e aventura</p>
+                        <a href="#">Ver séries</a>
+                    </div>
+                    <div class="genre-card scifi">
+                        <h3>Ficção Científica</h3>
+                        <p>Mundos futuros e tecnologia</p>
+                        <a href="#">Ver séries</a>
+                    </div>
+                    <div class="genre-card fantasy">
+                        <h3>Fantasia</h3>
+                        <p>Magia e mundos imaginários</p>
+                        <a href="#">Ver séries</a>
+                    </div>
+                    <div class="genre-card horror">
+                        <h3>Terror</h3>
+                        <p>Suspense e medo</p>
+                        <a href="#">Ver séries</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="genre-series">
+            <div class="container">
+                <h2>Séries por Gênero</h2>
+                <div class="genre-tabs">
+                    <button class="tab-btn active" data-genre="drama">Drama</button>
+                    <button class="tab-btn" data-genre="comedy">Comédia</button>
+                    <button class="tab-btn" data-genre="action">Ação</button>
+                </div>
+                <div class="tab-content active" id="drama">
+                    <div class="series-mini-grid">
+                        <div class="mini-serie">
+                            <img src="https://via.placeholder.com/150x100?text=Drama+1" alt="Série Drama">
+                            <h4>This Is Us</h4>
+                        </div>
+                        <div class="mini-serie">
+                            <img src="https://via.placeholder.com/150x100?text=Drama+2" alt="Série Drama">
+                            <h4>Grey's Anatomy</h4>
+                        </div>
+                        <div class="mini-serie">
+                            <img src="https://via.placeholder.com/150x100?text=Drama+3" alt="Série Drama">
+                            <h4>The Crown</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-content" id="comedy">
+                    <div class="series-mini-grid">
+                        <div class="mini-serie">
+                            <img src="https://via.placeholder.com/150x100?text=Comedy+1" alt="Série Comédia">
+                            <h4>Brooklyn Nine-Nine</h4>
+                        </div>
+                        <div class="mini-serie">
+                            <img src="https://via.placeholder.com/150x100?text=Comedy+2" alt="Série Comédia">
+                            <h4>The Good Place</h4>
+                        </div>
+                        <div class="mini-serie">
+                            <img src="https://via.placeholder.com/150x100?text=Comedy+3" alt="Série Comédia">
+                            <h4>Parks and Recreation</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-content" id="action">
+                    <div class="series-mini-grid">
+                        <div class="mini-serie">
+                            <img src="https://via.placeholder.com/150x100?text=Action+1" alt="Série Ação">
+                            <h4>Jack Ryan</h4>
+                        </div>
+                        <div class="mini-serie">
+                            <img src="https://via.placeholder.com/150x100?text=Action+2" alt="Série Ação">
+                            <h4>24 Hours</h4>
+                        </div>
+                        <div class="mini-serie">
+                            <img src="https://via.placeholder.com/150x100?text=Action+3" alt="Série Ação">
+                            <h4>Prison Break</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer>
         <div class="container">
-            <p>&copy; 2025 SeriesFlix - Todos os direitos reservados</p>
+            <p>&copy; 2025 SeriesFlix. Todos os direitos reservados.</p>
         </div>
     </footer>
 
-    <!-- Botão Voltar ao Topo -->
-    <a href="#" class="back-to-top">↑</a>
+    <script src="js/script.js"></script>
 </body>
 </html>

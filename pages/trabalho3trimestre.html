@@ -6,68 +6,64 @@
     <title>SeriesFlix - Sua plataforma de séries</title>
     <link rel="stylesheet" href="../stlyes/style.css">
 </head>
+<body>
     <header>
-        <div class="container header-content">
-            <div class="logo">SeriesFlix</div>
+        <div class="container">
+            <h1>SeriesFlix</h1>
             <nav>
                 <ul>
-                    <li><a href="index.html">Início</a></li>
-                    <li><a href="drama.html">Drama</a></li>
-                    <li><a href="comedia.html">Comédia</a></li>
-                    <li><a href="scifi.html">Ficção Científica</a></li>
-                    <li><a href="top10.html">Top 10</a></li>
+                    <li><a href="trabalho3trimestre.html" class="active">Home</a></li>
+                    <li><a href="trabalho3trimestrepag2.html">Séries Populares</a></li>
+                    <li><a href="trabalho3trimestrepag3.html">Lançamentos</a></li>
+                    <li><a href="trabalho3trimestrepag4.html">Gêneros</a></li>
+                    <li><a href="trabalho3trimestrepag5.html">Sobre</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
-    <main class="container">
-        <h1 class="page-title">Bem-vindo ao SeriesFlix</h1>
-        <p>Descubra as melhores séries de todos os tempos em nossa plataforma. Navegue por categorias e encontre sua próxima série favorita!</p>
-        
-        <h2>Séries em Destaque</h2>
-        <div class="series-grid">
-            <div class="serie-card">
-                <div class="serie-img">breaking bad</div>
-                <div class="serie-info">
-                    <h3>Breaking Bad</h3>
-                    <p>Um professor de química se transforma em um produtor de metanfetamina após descobrir que tem câncer.</p>
-                </div>
+    <main>
+        <section class="banner">
+            <div class="container">
+                <h2>Bem-vindo ao mundo das séries</h2>
+                <p>Descubra as melhores séries para maratonar</p>
             </div>
-            
-            <div class="serie-card">
-                <div class="serie-img">Game of Thrones</div>
-                <div class="serie-info">
-                    <h3>Game of Thrones</h3>
-                    <p>Nobres famílias lutam pelo controle do Trono de Ferro dos Sete Reinos de Westeros.</p>
-                </div>
-            </div>
-            
-            <div class="serie-card">
-                <div class="serie-img">Stranger Things</div>
-                <div class="serie-info">
-                    <h3>Stranger Things</h3>
-                    <p>Um grupo de crianças se envolve em uma série de eventos sobrenaturais na pacata cidade de Hawkins.</p>
-                </div>
-            </div>
-        </div>
+        </section>
 
-        <!-- Botões de navegação entre páginas -->
-        <div class="page-nav">
-            <a href="drama.html" class="nav-button">Séries de Drama</a>
-            <a href="comedia.html" class="nav-button">Séries de Comédia</a>
-            <a href="scifi.html" class="nav-button">Ficção Científica</a>
-            <a href="top10.html" class="nav-button">Top 10 Séries</a>
-        </div>
+        <section class="destaque">
+            <div class="container">
+                <h2>Série em Destaque</h2>
+                <div class="destaque-content">
+                    <div class="destaque-info">
+                        <h3>Stranger Things</h3>
+                        <p>Quando um garoto desaparece, uma pequena cidade descobre um mistério envolvendo experimentos secretos, forças sobrenaturais e uma garota muito estranha.</p>
+                        <a href="#" class="btn">Saiba mais</a>
+                    </div>
+                    <div class="destaque-image">
+                        <img src="https://i.ibb.co/V04fJVSk/image.png" alt="Stranger Things">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <div class="container">
+                <h2>Receba novidades</h2>
+                <p>Inscreva-se para receber as últimas atualizações sobre séries</p>
+                <form id="newsletter-form">
+                    <input type="email" placeholder="Seu e-mail" required>
+                    <button type="submit">Inscrever</button>
+                </form>
+            </div>
+        </section>
     </main>
 
     <footer>
         <div class="container">
-            <p>&copy; 2025 SeriesFlix - Todos os direitos reservados</p>
+            <p>&copy; 2025 SeriesFlix. Todos os direitos reservados.</p>
         </div>
     </footer>
 
-    <!-- Botão Voltar ao Topo -->
-    <a href="#" class="back-to-top">↑</a>
+    <script src="js/script.js"></script>
 </body>
 </html>
